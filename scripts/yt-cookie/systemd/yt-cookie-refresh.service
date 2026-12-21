@@ -1,0 +1,17 @@
+[Unit]
+Description=Refresh YouTube cookies (headless) and push them to the bot config
+After=network-online.target
+Wants=network-online.target
+# systemd counts every service start, not just failures. This guard catches a
+# rapid start loop without blocking the deployed timer's normal cadence.
+StartLimitIntervalSec=2min
+StartLimitBurst=3
+
+[Service]
+Type=oneshot
+TimeoutStartSec=8min
+StateDirectory=yt-cookie-refresh
+StateDirectoryMode=0700
+ExecCondition=/root/parse_hub_bot/scripts/yt-cookie/refresh-and-push.sh --check-cooldown
+# 仓库里的脚本（改完记得 scp 到 /opt/yt-browser/ 或直接指向仓库路径）
+ExecStart=/root/parse_hub_bot/scripts/yt-cookie/refresh-and-push.sh

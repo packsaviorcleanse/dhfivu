@@ -1,0 +1,170 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+024738655610: Inline "Original URL" option
+047ddf74eb5e: This is not your configuration
+04f706887b08: Bot has not joined this channel, please add the Bot to the channel before configuring
+059880e54bc6: Added to the whitelist (regular user)
+06778dbf05d5: Platform Management
+091d3a0665fa: Channel Configuration
+09f6a39f78df: Demoted to regular user
+0a87f26596ed: Source ({display})
+0d3d68e32996: A task with the same content is already being parsed, waiting for parsing to complete...
+0f6c4353601e: Send original file to avoid quality compression
+0f6cedccc5d3: Too many GIFs, skipping upload, please download manually
+1080fafe7253: '/jx <link> - parse and preview the content
+
+  /raw <link> - send the original file, avoiding compression
+
+  /zip <link> - send as an archive with parse info
+
+  /jxjx <link> - parse bypassing the cache
+
+  /cfg - settings
+
+  /cfg <channel username/link/id> - channel settings'
+12c8ffb4c410: 'Usage: /t <post link>'
+139669c83cc6: Already an administrator
+1a603ac4b55c: Please send `/cfg` in private chat, group, or topic, or use `/cfg <channel username/link/id>` to configure
+1d30c358e2a1: Default parsing mode
+1edff073d48e: Replies
+1f3c920d087b: Processing...
+2075ffbe4ae9: Try again later
+224e2ccda861: Configuration
+23d39ae9e4f8: 🖼 Show {count} more images
+26ca20b161c3: Source
+2726326e3e92: This command is restricted to the super admin
+27350d00b70d: Uploading...
+295bb704f520: Language
+2bc28481a223: Automatically delete link messages
+2c055973c8bc: Please try again later, or send the link in the chat
+30364e475d07: This is not your operation
+3065ed13e5f9: Get original link
+33ccc7a4682a: Unsupported platform
+35277da314ea: You are not allowed to use this command
+373e2207fa07: No cache
+3795485677d6: Group Configuration
+38a42cd2eec9: ({details})
+39b75e75d433: Video cover
+39d2213b4a9a: The whitelist is empty
+3a6fc1464f5f: Not in the whitelist
+3d3eeb2bc9cd: Unknown configuration item
+3fea7ca76cde: Reactions
+405ba1795958: Topic Configuration
+41470f9ce30a: Translation failed, please try again later
+421687e6f757: '{target} is in the config (ADMIN_USERS); edit .env to remove them'
+460ce129a523: Downloading...
+4833c4c22f97: '**Send share link for parsing**
+
+
+  **Supported platforms:**
+
+  <blockquote expandable>{get_supported_platforms()}</blockquote>
+
+
+  **Command list:**
+
+  <blockquote expandable>/jx <link> - Parse and preview content
+
+  /raw <link> - Send original file to avoid quality compression
+
+  /zip <link> - Pack and send with parsing information
+
+  /jxjx <link> - Bypass cache parsing
+
+
+  /cfg - Configuration
+
+  /cfg <channel username/link/id> - Channel configuration
+
+  </blockquote>
+
+
+  **Open source: [GitHub](https://github.com/BraveSail/shirobako)**'
+4a95dc279e92: '**Send a share link to parse it**'
+4e9ce9dfe13d: Hide Title
+4fb5f29ee802: Please add a link or reply to a message
+5348dcac296c: Parsing failed
+55374d7b243c: Comments
+569c1f28ab00: Packaging...
+5861d620c41d: Downloading... | {current}/{total}
+5a9f36a77173: Package
+5b943dc87178: GIF download link
+5bc4920f7c82: "{format_label(f'{stage}错误:')} \n```\n{error}```"
+5e788d9e0992: Non-channel
+5f3b5d4e0055: '**Commands:**'
+5f411223ca5a: Back
+607e7a4f377f: views
+6740d8c7b274: Reply to message
+6769c172299c: You are not an admin of this chat, no permission to modify configuration
+68957ac274c5: Downloading... | {current * 100 / total:.0f}%
+6c3cc1a489b2: Not an administrator
+6c6a39ac8cf3: Added to the whitelist
+'734176584215': You are not the owner of this channel, no permission to modify channel configuration
+7527da8954f3: Regular user
+75f0fa966d82: likes
+769d88e425e0: Done
+77274b54a324: '{stage} error:'
+777ab5422d34: Super admin
+7a425880c8d8: 'Cleared all caches (Redis): {persistent} persistent · {result} result'
+7b000c997e5e: 📊 Poll
+7d9d43d89239: Promoted to administrator
+7eafd0a497bd: '
+
+
+  <b>Feedback: @MisakaSisters</b>'
+816de50b9e0e: Please enter the link in the chat box
+8472b9d2a8a9: Votes
+868afb493654: Select configuration target
+876f8af3d499: '**Source: [GitHub](https://github.com/BraveSail/shirobako)**'
+8a8672da4ab7: Unsupported configuration item
+91f015aa09bc: Reply to someone's message, or give a user ID
+945599b91845: Disable parsing progress
+968e5675d74c: '**Supported platforms:**'
+9b3dbf3e3f85: Hide bottom "Source"
+9f2179d61e09: X translation requires a login session (auth_token / ct0 missing)
+9f4109b135c3: (Translated)
+a3e3b88377c8: Start
+a4acafd79982: Already in the whitelist
+ab480060abb1: Do not display error logs
+ad4fff48f141: No permission
+ad66098d7867: Retain error logs
+aef1e20b40db: '"{title}"'
+b1dae9bc5cab: Administrator
+b3bbb48dcb10: Parsing too frequently, please try again after {e.retry_after:.1f}s
+b6aaf8f2a2be: Individual configuration within group
+b765e4eb1844: Original link
+be6f406c8f81: Personal Configuration
+bebccdf7a76e: Invalid link format
+c039b80e17dd: Aggregate Parsing
+c11154582f8a: Hide Introduction
+c2236f70c559: Bypass cache parsing
+c25add78a072: "{t} \n```\n{error}```"
+c4638f9eedae: Removed from the whitelist
+c7939381812e: (Translated from {language})
+c909e6eb65aa: Share
+d147c9a262cf: X returned no translation (this post may not be translatable)
+d2282636abc7: Configuration panel
+d34addb9b2f0: Cache cleared
+d4b153707c28: Available to whitelisted users only
+d5631690265c: Unrecognized configuration target
+d5a73b0c7f2f: Upload
+d9d060bed1f0: '{total:,} votes total'
+da86ae7e75fe: Discussion
+e14de27e8559: '{target_label}'
+e3889d130a2f: '>**To ensure a good experience for all users, rate limiting is currently enabled**
+
+
+  >This project is open source. If you have high-frequency or bulk parsing needs, it is recommended to deploy your own instance to avoid triggering Telegram API global rate limits.
+
+
+  **Open source repository: [GitHub](https://github.com/BraveSail/shirobako)**'
+e3ab31c8d89c: Parse and preview content
+e4f6307e1c4f: 'Switched to: {LANG_MAP[selected]}'
+e7f40ca894a3: Poll
+ea15ae2b7fba: Option
+eaa3cd851501: Custom Copy
+edc9eddc4462: Translate a post
+f047ff589a7a: Pack and send with parsing information
+f1d192b54c3b: Show full text
+f6f18e097963: Whitelist
+fe76fe2b4eef: '{voters} voters'
+ff7e330bebf8: Individual configuration within topic

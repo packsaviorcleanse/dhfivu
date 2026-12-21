@@ -1,0 +1,173 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+024738655610: Inline "Originele URL" optie
+047ddf74eb5e: Dit is niet jouw configuratie
+04f706887b08: Bot is niet toegevoegd aan dit kanaal, voeg de Bot eerst toe aan het kanaal voordat je het configureert
+059880e54bc6: Toegevoegd aan de whitelist (gewone gebruiker)
+06778dbf05d5: Platformbeheer
+091d3a0665fa: Kanaalconfiguratie
+09f6a39f78df: Teruggezet naar gewone gebruiker
+0a87f26596ed: Bron ({display})
+0d3d68e32996: Er is al eenzelfde taak bezig met ontleden, wacht tot het ontleden is voltooid...
+0f6c4353601e: Stuur het originele bestand om kwaliteitscompressie te voorkomen
+0f6cedccc5d3: Te veel GIF's, upload wordt overgeslagen, download ze zelf
+1080fafe7253: '/jx <link> - parsen en voorbeeld tonen
+
+  /raw <link> - origineel bestand sturen, zonder compressie
+
+  /zip <link> - als archief met parse-info sturen
+
+  /jxjx <link> - parsen met omzeiling van de cache
+
+  /cfg - instellingen
+
+  /cfg <kanaalnaam/link/id> - kanaalinstellingen'
+12c8ffb4c410: 'Gebruik: /t <link naar bericht>'
+139669c83cc6: Is al beheerder
+1a603ac4b55c: Stuur `/cfg` in een privébericht, groep of onderwerp, of gebruik `/cfg <kanaal gebruikersnaam/link/id>` om te configureren
+1d30c358e2a1: Standaard parseermodus
+1edff073d48e: Antwoorden
+1f3c920d087b: Bezig met verwerken...
+2075ffbe4ae9: Probeer het later opnieuw
+224e2ccda861: Configuratie
+23d39ae9e4f8: 🖼 Nog {count} afbeeldingen tonen
+26ca20b161c3: Bron
+2726326e3e92: Dit commando is alleen voor de superbeheerder
+27350d00b70d: Bezig met uploaden...
+295bb704f520: Taal
+2bc28481a223: Automatisch verwijderde linkberichten
+2c055973c8bc: Probeer het later opnieuw of stuur de link in de chat
+30364e475d07: Dit is niet jouw actie
+3065ed13e5f9: Oorspronkelijke link ophalen
+33ccc7a4682a: Niet-ondersteund platform
+35277da314ea: Je mag dit commando niet gebruiken
+373e2207fa07: Geen cache
+3795485677d6: Groepsconfiguratie
+38a42cd2eec9: ({details})
+39b75e75d433: Videominiatuur
+39d2213b4a9a: De whitelist is leeg
+3a6fc1464f5f: Staat niet in de whitelist
+3d3eeb2bc9cd: Onbekende configuratieoptie
+3fea7ca76cde: Reacties
+405ba1795958: Topicconfiguratie
+41470f9ce30a: Vertaling mislukt, probeer het later opnieuw
+421687e6f757: '{target} staat in de configuratie (ADMIN_USERS); bewerk .env om te verwijderen'
+460ce129a523: Bezig met downloaden...
+4833c4c22f97: '**Stuur een deel-link om te parseren**
+
+
+  **Ondersteunde platforms:**
+
+  <blockquote expandable>{get_supported_platforms()}</blockquote>
+
+
+  **Lijst met commando''s:**
+
+  <blockquote expandable>/jx <link> - Parseer en bekijk inhoud
+
+  /raw <link> - Stuur het originele bestand om kwaliteitscompressie te voorkomen
+
+  /zip <link> - Verpak en stuur, inclusief parseer informatie
+
+  /jxjx <link> - Omzeil cache parsing
+
+
+  /cfg - Configuratie
+
+  /cfg <kanaal gebruikersnaam/link/id> - Kanaalconfiguratie
+
+  </blockquote>
+
+
+  **Open source adres: [GitHub](https://github.com/BraveSail/shirobako)**'
+4a95dc279e92: '**Stuur een deellink om te parsen**'
+4e9ce9dfe13d: Titel verbergen
+4fb5f29ee802: Voeg een link toe of beantwoord een bericht
+5348dcac296c: Parseren mislukt
+55374d7b243c: Opmerkingen
+569c1f28ab00: Bezig met inpakken...
+5861d620c41d: Bezig met downloaden... | {current}/{total}
+5a9f36a77173: Inpakken
+5b943dc87178: GIF downloadlink
+5bc4920f7c82: "{format_label(f'{stage}错误:')} \n```\n{error}```"
+5e788d9e0992: Geen kanaal
+5f3b5d4e0055: '**Opdrachten:**'
+5f411223ca5a: Terug
+607e7a4f377f: weergaven
+6740d8c7b274: Antwoord op bericht
+6769c172299c: Je bent geen beheerder van deze chat, je hebt geen toestemming om de configuratie te wijzigen
+68957ac274c5: Bezig met downloaden... | {current * 100 / total:.0f}%
+6c3cc1a489b2: Is geen beheerder
+6c6a39ac8cf3: Toegevoegd aan de whitelist
+'734176584215': Je bent geen eigenaar van dit kanaal, je hebt geen toestemming om de kanaalconfiguratie te wijzigen
+7527da8954f3: Gewone gebruiker
+75f0fa966d82: vind-ik-leuks
+769d88e425e0: Voltooid
+77274b54a324: '{stage} fout:'
+777ab5422d34: Superbeheerder
+7a425880c8d8: 'Alle caches geleegd (Redis): {persistent} persistent · {result} resultaat'
+7b000c997e5e: 📊 Peiling
+7d9d43d89239: Gepromoveerd tot beheerder
+7eafd0a497bd: '
+
+
+  <b>Probleemfeedback: @MisakaSisters</b>'
+816de50b9e0e: Voer een link in het chatvenster in
+8472b9d2a8a9: Stemmen
+868afb493654: Kies configuratiedoel
+876f8af3d499: '**Bron: [GitHub](https://github.com/BraveSail/shirobako)**'
+8a8672da4ab7: Niet-ondersteunde configuratieoptie
+91f015aa09bc: Antwoord op iemands bericht, of geef een gebruikers-ID
+945599b91845: Parsing voortgang uitschakelen
+968e5675d74c: '**Ondersteunde platforms:**'
+9b3dbf3e3f85: Verberg "Bron" onderaan
+9f2179d61e09: X-vertaling vereist een ingelogde sessie (auth_token / ct0 ontbreken)
+9f4109b135c3: (Vertaald)
+a3e3b88377c8: Start
+a4acafd79982: Staat al in de whitelist
+ab480060abb1: Foutlogboeken niet weergeven
+ad4fff48f141: Geen toestemming
+ad66098d7867: Foutlogboek bewaren
+aef1e20b40db: '"{title}"'
+b1dae9bc5cab: Beheerder
+b3bbb48dcb10: Te vaak geanalyseerd, probeer het opnieuw na {e.retry_after:.1f}s
+b6aaf8f2a2be: Persoonlijke configuratie binnen groep
+b765e4eb1844: Originele link
+be6f406c8f81: Persoonlijke configuratie
+bebccdf7a76e: Ongeldig linkformaat
+c039b80e17dd: Geaggregeerde ontleding
+c11154582f8a: Introductie verbergen
+c2236f70c559: Cache-omzeiling parsing
+c25add78a072: "{t} \n```\n{error}```"
+c4638f9eedae: Verwijderd van de whitelist
+c7939381812e: (Vertaald uit het {language})
+c909e6eb65aa: Aandeel
+d147c9a262cf: X gaf geen vertaling terug (dit bericht is mogelijk niet vertaalbaar)
+d2282636abc7: Configuratiepaneel
+d34addb9b2f0: Cache gewist
+d4b153707c28: Alleen voor gebruikers op de whitelist
+d5631690265c: Kan configuratiedoel niet herkennen
+d5a73b0c7f2f: Uploaden
+d9d060bed1f0: '{total:,} stemmen totaal'
+da86ae7e75fe: Discussie
+e14de27e8559: '{target_label}'
+e3889d130a2f: '
+
+
+  >**Om de gebruikservaring voor alle gebruikers te waarborgen, is er momenteel een snelheidslimiet ingeschakeld**
+
+
+  >Dit project is open source. Als u frequente of batchverwerking nodig heeft, wordt aanbevolen om uw eigen instantie te implementeren om te voorkomen dat de wereldwijde snelheidslimiet van de Telegram API wordt geactiveerd.
+
+
+  **Open source locatie: [GitHub](https://github.com/BraveSail/shirobako)**'
+e3ab31c8d89c: Parseer en bekijk inhoud
+e4f6307e1c4f: 'Gewisseld naar: {LANG_MAP[selected]}'
+e7f40ca894a3: Peiling
+ea15ae2b7fba: Optie
+eaa3cd851501: Aangepaste tekst
+edc9eddc4462: Een bericht vertalen
+f047ff589a7a: Verpak en stuur, inclusief parseer informatie
+f1d192b54c3b: Volledige tekst weergeven
+f6f18e097963: Whitelist
+fe76fe2b4eef: '{voters} deelnemers'
+ff7e330bebf8: Persoonlijke configuratie binnen onderwerp
